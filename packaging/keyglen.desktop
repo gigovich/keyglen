@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Keyglen
+GenericName=Keyboard Profile Editor
+Comment=Edit profiles for the wired Kinesis Advantage360
+Exec=keyglen
+Icon=keyglen
+Terminal=false
+Categories=Settings;HardwareSettings;
+StartupWMClass=keyglen
